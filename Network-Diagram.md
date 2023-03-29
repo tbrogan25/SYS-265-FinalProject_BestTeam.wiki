@@ -1,1 +1,0 @@
-![nwdiagImage](https://user-images.githubusercontent.com/89802481/228586965-31151342-7744-4be0-8610-781a0a4df845.png)
