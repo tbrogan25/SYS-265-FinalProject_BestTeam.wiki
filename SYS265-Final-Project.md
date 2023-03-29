@@ -1,12 +1,12 @@
 # Best Team's Final Project
 
-Welcome to the SYS-265-FinalProject_BestTeam wiki!
+Welcome to the Best Team's SYS265 Final Project wiki!
 
 ## Final Project VMs
 
 | Hostname | LAN IP | Description |
 | ------------- | ------------- | -------------                      | 
-| fw1 | 172.16.1.2 | pfSense Firewall |
+| [[fw1]] | 172.16.1.2 | pfSense Firewall |
 | docker | 172.16.1.5 | Ubuntu Docker Server |  
 | dhcp1  | 172.16.1.10 | CentOS 7 DHCP |  
 | dhcp2 | 172.16.1.11 | CentOS 7 DHCP  |  
