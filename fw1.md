@@ -19,6 +19,10 @@
 
 ## Web GUI Configuration
 
+| User | PW  |
+| --------| ---------|
+| admin     | pfsense |
+
 * ``http://172.16.1.2``
 
 * Hostname: fw1
