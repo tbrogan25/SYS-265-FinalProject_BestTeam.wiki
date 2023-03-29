@@ -17,8 +17,8 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 | [[mgmt2]] | 172.16.1.16 | Ubuntu Ansible Controller  | 
 | [dfs1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/dfs1,-dfs2) | 172.16.1.17 | Server Core DFS  |  
 | [dfs2](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/dfs1,-dfs2) | 172.16.1.18 | Server Core DFS  |  
-| [[w1]] | DHCP 172.16.1.100 | Windows 10 Workstation |
-| [[w2]] | DHCP 172.16.1.101 | Windows 10 Workstation |
+| [w1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/w1,-w2) | DHCP 172.16.1.100 | Windows 10 Workstation |
+| [w2](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/w1,-w2) | DHCP 172.16.1.101 | Windows 10 Workstation |
 
 ## Requirements 
 
