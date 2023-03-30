@@ -40,9 +40,9 @@ dc2 is the secondary domain controller for the ``bestteam.local`` domain
 
 ## Promoting to Secondary DC
 
-When running the PowerShell script to install ADDS and join the existing domain, simply answer ``n`` when asked to 
+When running the PowerShell script to install ADDS and join the existing domain, simply answer ``n`` when asked if the server will be primary domain controller and ``y`` when asked if it will be a secondary one.
 
-* DNS server needs to be pointed to primary DC first before the script is run with ``sconfig``
+The only big difference between the commands for a secondary DC compared to those used for to set up a primary DC is the fact that the DNS server of the secondary DC needs to be the primary DC. The script includes this functionality then adds a secondary DNS server of itself.
 
 
 # Redundancy
