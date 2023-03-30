@@ -24,7 +24,9 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 
 * Open image in a new tab for better view
 
-![image](https://user-images.githubusercontent.com/89802481/228913266-dc4c0b08-9813-4d1c-96da-dde6c3cd6d56.png)
+### Module 1
+
+![image](https://user-images.githubusercontent.com/89802481/228921470-74db2b47-d653-4bba-b39a-2d8fb17ce0e6.png)
 
 ## Requirements 
 
