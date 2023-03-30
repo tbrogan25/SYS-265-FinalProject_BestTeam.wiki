@@ -4,7 +4,7 @@
 
 | Adapter | Network  | IP            |
 | --------| ---------| ------------- | 
-| em0     | WAN      | 10.0.17.117/24
+| em0     | WAN      | 10.0.17.202/24
 | em1     | LAN      | 172.16.1.2/24
 
 * Two vCenter network adapters: WAN, LAN
