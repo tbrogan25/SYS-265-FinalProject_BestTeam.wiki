@@ -33,4 +33,7 @@
 
 * PowerShell script installed ADDS and joined to domain
 
+* DNS server needs to be pointed to primary DC first before the script is run with ``sconfig``
+
+
 
