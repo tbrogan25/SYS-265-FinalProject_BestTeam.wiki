@@ -1,3 +1,5 @@
+[mgmt1 Configuration](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt1/mgmt1-configuration)
+
 * Hostname: mgmt1
 
 | User | PW |
