@@ -1,4 +1,4 @@
-[mgmt1 Configuration](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt1/mgmt1-configuration)
+# mgmt1 Configuration
 
 * Hostname: mgmt1
 
@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/97900508/228876338-b3e4f1ef-a3a6-43e5-84a1-b4ff76eae6f2.png)
 
 
-* Creating Domain Users
+## Creating Domain Users
 
 | User  | PW|
 | ------------- | ------------- |
@@ -29,7 +29,7 @@
 
 ![image](https://user-images.githubusercontent.com/97900508/228885685-11c196ad-17af-441e-948a-f912ac0c687b.png)
 
-DNS Records
+## DNS Records
 * Adding an A and PTR record for fw1
 
 ![image](https://user-images.githubusercontent.com/97900508/228885936-3169e590-8f9a-4adf-a10c-58b32bbc6baf.png)
