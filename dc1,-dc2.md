@@ -1,7 +1,7 @@
 # Summary
 The following configuration is for two domain controllers, named dc1 and dc2. dc1 is the primary domain controller for the domain ``bestteam.local`` while dc2 is a secondary domain controller. ADDS data is replicated between the two machines meaning that if one domain controller is shut down, the other will provide AD services for the domain. 
 
-Both domain controllers were initially configured with the [basicSetup.ps1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/235c8b065debdf47a903f760337ee29f6298a1a9/windowsScripting/basicSetup.ps1) script, then ADDS was installed and configured via the [redundantAD.ps1]() script. A physical USB was also used to run these scripts.
+Both domain controllers were initially configured with the [basicSetup.ps1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/235c8b065debdf47a903f760337ee29f6298a1a9/windowsScripting/basicSetup.ps1) script, then ADDS was installed and configured via the [redundantAD.ps1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/main/windowsScripting/redundantAD.ps1) script. A physical USB was also used to run these scripts.
 
 # dc1 Configuration
 
