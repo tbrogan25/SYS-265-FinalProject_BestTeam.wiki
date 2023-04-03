@@ -24,13 +24,19 @@ We are also not using DHCP or IPv6 on the firewall so these prompts can be denie
 
 To finalize the configuration, firewall settings need to be accessed through a browser. But before we can do that, a client workstation (w1 or w2) needs to be configured with a working browser.
 
-In a browser, I navigated to ```https://10.0.5.2``` to finish configuring the firewall, where I set its hostname, added to it to the bestteam.local domain, set its DNS to be 8.8.8.8, and unblocked private networks from accessing the firewall as our virtual WAN is a private network.
+-------------------------------------------
 
-![image](https://user-images.githubusercontent.com/89802481/213949529-33a9905b-ed4c-4c6c-b3b5-e3d81f0b5a4e.png)
-
-## Web GUI Configuration
+##### fw1 GUI Creds
 
 | User | PW  |
 | --------| ---------|
 | admin     | pfsense |
+
+-------------------------------------------
+
+In a browser, I navigated to ```https://10.0.5.2``` to finish configuring the firewall, where I set its hostname, added to it to the bestteam.local domain, set its DNS to be 8.8.8.8, and unblocked private networks from accessing the firewall as our virtual WAN is a private network.
+
+![image](https://user-images.githubusercontent.com/89802481/213949529-33a9905b-ed4c-4c6c-b3b5-e3d81f0b5a4e.png)
+
+
 
