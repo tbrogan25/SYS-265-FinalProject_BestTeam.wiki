@@ -26,6 +26,10 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 
 ![image](https://user-images.githubusercontent.com/89802481/228921470-74db2b47-d653-4bba-b39a-2d8fb17ce0e6.png)
 
+### Module 2
+
+![image](https://user-images.githubusercontent.com/89802481/229535962-cd39195b-f511-4aec-bd81-0562630fd35e.png)
+
 ## Requirements 
 
 * [[rvtm]]
