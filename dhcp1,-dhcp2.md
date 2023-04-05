@@ -21,7 +21,20 @@ Here are the configuration files: [DHCP1 Configuration](https://github.com/tbrog
 
 In short, the configuration file features two sections - the failover section and the lease section. While the lease section is the same on both devices, the failover section changes to reflect device IP, and whether or not the device is the primary controller. Additionally, the mclt and split options are only set on the primary controller. MCLT (maximum client lead time) is how long one DHCP server can extend a DHCP lease while the other server is down and cannot see the update. Split options specifies if the servers should load balance while both are up. I have enabled load balancing on our systems.
 
+DHCP1 Failover:
+
+![image](https://user-images.githubusercontent.com/112715413/229964440-13db7c1d-a0c9-4e40-b5a6-9c4b680e1421.png)
+
+DHCP2 Failover:
+
+![image](https://user-images.githubusercontent.com/112715413/229964347-2a9d40bc-ed67-41d9-a37d-e2f394ee56dc.png)
+
 The lease section is typical for our environment. It specifies the domain name, DNS server address, default gateway address, and subnet mask. Additionally, it assigns an IP address between 172.16.1.100 and 172.16.1.150. It also directs the configuration to refer to the failover peer section for failover information.
+
+DHCPD Lease Information:
+
+![image](https://user-images.githubusercontent.com/112715413/229964259-1e78dfa8-b210-413a-8767-913958473f4c.png)
+
 
 ## Testing DHCP
 To test DHCP, I used W1 and W2. For my first test, both DHCP servers were on. I run `ipconfig -release` and `ipconfig -renew`, and was able to get dynamically assigned IP addresses. I then repeated this test with only DHCP1 on and with only DHCP2 on. I was able to get addresses from DHCP both times.
