@@ -18,11 +18,6 @@
 
 ![image](https://user-images.githubusercontent.com/97900508/230781057-06b638a9-cb71-4975-9501-f452511c3d3f.png)
 
-## Installing ansible
-
-`sudo apt install ansible sshpass python3-paramiko `
-
-![image](https://user-images.githubusercontent.com/97900508/230781223-d932a5d9-3f2c-4448-81da-a686f6484fa3.png)
 
 ## Setting up OpenSSH on mgmt1, dc1, and dc2
 
@@ -49,6 +44,12 @@
 * `ssh-add -t 14400`
 
 ![image](https://user-images.githubusercontent.com/97900508/230782743-6540be44-da12-4d8b-8899-dd9a0a8b4b28.png)
+
+## Installing ansible
+
+`sudo apt install ansible sshpass python3-paramiko `
+
+![image](https://user-images.githubusercontent.com/97900508/230781223-d932a5d9-3f2c-4448-81da-a686f6484fa3.png)
 
 
 
