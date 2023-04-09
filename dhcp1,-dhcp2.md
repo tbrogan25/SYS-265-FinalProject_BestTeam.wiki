@@ -37,7 +37,7 @@ The lease section is typical for our environment. It specifies the domain name, 
 
 
 ## Testing DHCP
-To test DHCP, I used W1 and W2. For my first test, both DHCP servers were on. I run `ipconfig -release` and `ipconfig -renew`, and was able to get dynamically assigned IP addresses. I then repeated this test with only DHCP1 on and with only DHCP2 on. I was able to get addresses from DHCP both times.
+To test DHCP, I used W1 and W2. For my first test, both DHCP servers were on. I ran `ipconfig -release` and `ipconfig -renew`, and was able to get dynamically assigned IP addresses. I then repeated this test with only DHCP1 on and with only DHCP2 on. I was able to get addresses from DHCP both times.
 
 **A successful test result:**
 
