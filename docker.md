@@ -21,10 +21,10 @@ An official Docker NGINX image exists and can be pulled from the remote Docker H
 Now the NGINX test page should appear in the browser on port 8080. 
 
 ## Adding Custom HTML to NGINX
-I will be creating a bind mount to mount a local directory containing my desired HTML files to the NGINX container. I first need to stop Docker container with:
+We will be creating a bind mount to mount a local directory containing the desired HTML files to the NGINX container. We first need to stop Docker container with:
 * ``docker stop web``
 
-Because NGINX refers to the ``/usr/share/nginx/html`` directory for files to be hosted, I need to mount existing local directories to this directory. In my home directory, I created another directory called ``site-content`` and added a custom ``index.html`` file within it.
+Because NGINX refers to the ``/usr/share/nginx/html`` directory for files to be hosted, we need to mount existing local directories to this directory. In my home directory, we created another directory called ``site-content`` and added a custom ``index.html`` file within it.
 
 ![image](https://user-images.githubusercontent.com/89802481/230926904-7fabbb96-53dc-4e73-a7a1-2be5ceb4a414.png)
 
