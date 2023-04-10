@@ -41,7 +41,7 @@ A shared folder can be created within Computer Management. Domain Admins have fu
 
 ### mgmt1 Namespace
 
-mgmt1 will be a namespace server allowing local files to be spread over to a DFS on the dfs1 and dfs2 machines. I created a namespace called ``workstation-directories`` and allowed everyone to read and Domain Admins full control. 
+mgmt1 will be a namespace server allowing local files to be spread over to a DFS on the dfs1 and dfs2 machines (the shared folders I created earlier). I created a namespace called ``workstation-directories`` and allowed everyone to read and Domain Admins full control. 
 
 ![image](https://user-images.githubusercontent.com/89802481/230945934-d8b1dfe4-fbd0-40b1-b531-c2176d0a02e1.png)
 
