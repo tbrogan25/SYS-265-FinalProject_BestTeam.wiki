@@ -13,6 +13,8 @@ The network was configured as follows with ``netplan``.
 
 ## Installing Docker
 
+The below steps detail a connection to the official Docker repository by adding a new package source, adding the Docker GPG key for a valid download, and a package installation.
+
 ```
 sudo apt update
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
