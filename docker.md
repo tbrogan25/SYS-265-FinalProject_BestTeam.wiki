@@ -1,4 +1,6 @@
 # Summary
+**Add docker config file to GH**
+
 The following configuration is for an Ubuntu 20.04 Docker server with an Nginx web server running within a Docker container. The machine is consequently named docker. 
 
 ## Initial Config
