@@ -51,6 +51,51 @@ Test folder "TIM-TEST" and file within the workstation-directories share is view
 
 ![image](https://user-images.githubusercontent.com/89802481/230951265-c9f82f31-0347-4465-ac05-3503fb496439.png)
 
+## Group Policy
+Goal: Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
+
+Roaming User Profiles redirects user profiles to a file share so that users receive the same operating system and application settings on multiple computers. When a user signs in to a computer by using an account that's set up with a file share as the profile path, the user's profile loads to the local computer and merges with the local profile, if present. When the user signs out of the computer, the local copy of their profile, including any changes, merges with the server copy of the profile. Typically, a network administrator enables Roaming User Profiles on domain accounts.
+
+Created ``Workstations`` OU and moved W1 and W2 Computer objects inside.
+
+Created GPO on the ``Workstations`` OU called ``Workstation Profiles``
+
+Computer Configuration > Administrative Templates > System > User Profiles > "Set roaming profile path for all users logging onto this computer"
+
+![image](https://user-images.githubusercontent.com/89802481/231600602-9c50c32b-9669-4d85-953c-c206ba45ab59.png)
+
+Enable policy.
+
+To give each user logging on to either workstation an individual folder for their profile within the DFS, specify the following value for the above GPO:
+
+``\\bestteam.local\workstation-directories\%USERNAME%``
+
+ - - - - - - - - 
+
+Then in the same GPO, redirect each specific folder that would be in a user's home directory to the DFS share path.
+
+User Configuration > Policies > Windows Settings > Folder Redirection
+
+For example, with the Desktop folder. 
+
+Target tab. Setting: ``Basic - Redirect everyone's folder to the same location``
+
+Target folder location: ``Redirect to the following location``
+
+Root path: ``\\bestteam.local\workstation-directories\%USERNAME%\Desktop``
+
+![image](https://user-images.githubusercontent.com/89802481/231604157-d63622f0-e1fc-4ef6-b40a-fa799b399f42.png)
+
+After this, the ``bestteam-adm`` domain account was logged in and a corresponding profile folder was created on the DFS, syncing all data. When I created a file on w1, it appeared on w2 as well. 
+
+However, for the ``bestteam`` domain account, no profile folder was created and I received the below error.
+
+## Troubleshooting
+
+![image](https://user-images.githubusercontent.com/89802481/231605019-80eb6052-c3de-430c-848c-0133e751846d.png)
+
+
+
 
 
 
