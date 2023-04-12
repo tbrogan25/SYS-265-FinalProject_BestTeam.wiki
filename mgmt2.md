@@ -72,4 +72,28 @@ To ensure Ansible was working and that we had connections to all necessary hosts
 # MGMT2 as an Ansible Controller
 To fulfill RVTM requirements 4, 11, 12, 13, and 14, we had to use MGMT2 as an Ansible controller and deploy a variety of accounts and services across several different machines. This section will cover the use of Ansible to deploy Windows domain user accounts, Linux local accounts, apt and yum packages, and the application Gitlab on the Util machine.
 
+## Using Ansible to Create Windows Users
+To deploy Windows Domain user accounts, I used the community.windows.win_domain_user Ansible module. As you can see in the [windowsUserCreation.yml](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/00d60724b9b2d293f55392b9f4cfa3e79d408d80/configFiles/ansibleConfigs/windowsUserCreation.yml) file, I also had to specify the account username and password, and an AD-joined account with sufficient privileges to create the account. Prior to running this playbook, I made a new OU called Ansible Users on DC1, as well as an ansibleDeployer account, so that our named admin credentials were not viewable within the playbook. I then used the command `ansible-playbook userCreation.yml -i inventory.txt -u ansibleDeployer@bestteam.local --ask-pass` to run the playbook and create the user. 
+
+**Running the Playbook:**
+![image](https://user-images.githubusercontent.com/112715413/231560725-18fcd875-ecee-4264-b407-bda97477324a.png)
+
+**testUser appears in the OU:**
+
+![image](https://user-images.githubusercontent.com/112715413/231561151-a1f25f9e-1015-4108-aad5-254913f42524.png)
+
+## Using Ansible to Create Linux Users
+I used a very similar process to create Linux users via Ansible. In this case, User Creation is the first task within the [linuxAnsible.yml](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/00d60724b9b2d293f55392b9f4cfa3e79d408d80/configFiles/ansibleConfigs/linuxAnsible.yml) file. It uses ansible.builtin.user module, which requires a username and password for the new user. This was interesting to configure, because it actually wanted a SHA-512 hash instead of a plain-text password. I used the command `mkpasswd --method=sha-512 fakePassword >> linuxAnsible.yml` to convert the password to the hash and pipe it into the .yml file. I was then able to run the playbook and create the accounts using the command `ansible-playbook linuxAnsible.yml -i inventory.txt`.
+
+**A Successful Playbook Run:** 
+
+![image](https://user-images.githubusercontent.com/112715413/231563686-0fed1984-9e1e-4c51-87c4-54bc953db525.png)
+
+**A Successful Login from the linuxTest User on DHCP1**
+
+![image](https://user-images.githubusercontent.com/112715413/231566360-22573fb2-2a66-4bc6-9ad0-19555cf85d45.png)
+
+## Deploying an APT Package with Ansible
+## Deploying a YUM Package with Ansibile
+
 
