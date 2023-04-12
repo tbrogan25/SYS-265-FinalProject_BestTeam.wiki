@@ -94,6 +94,22 @@ I used a very similar process to create Linux users via Ansible. In this case, U
 ![image](https://user-images.githubusercontent.com/112715413/231566360-22573fb2-2a66-4bc6-9ad0-19555cf85d45.png)
 
 ## Deploying an APT Package with Ansible
-## Deploying a YUM Package with Ansibile
+Deploying an APT package was the third task of the [linuxAnsible.yml](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/00d60724b9b2d293f55392b9f4cfa3e79d408d80/configFiles/ansibleConfigs/linuxAnsible.yml) playbook. I decided to install Apache2 by using the ansible.builtin.apt module. This was quite simple, as I just had to specify the name of the package and the state. I set the state to present, because I wanted Apache to be installed. For this to work, I had to set up an SSH connection and passwordless login to Docker (an Ubuntu Linux server), using the steps outlined above. I then was able to run the playbook using the command ` ansible-playbook linuxAnsible.yml -i inventory.txt`. The play ran successfully, and apache was installed.
 
+**APT Install Apache2:**
+
+![image](https://user-images.githubusercontent.com/112715413/231568146-77a5fb08-11a3-4015-a2f2-0cfc85b6f239.png)
+
+**Apache2 Active and Running:**
+
+![image](https://user-images.githubusercontent.com/112715413/231568373-839c6b9d-d657-4eb8-9639-af7d6a408951.png)
+
+## Deploying a YUM Package with Ansible
+Deploying a YUM package was the second task of the [linuxAnsible.yml](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/00d60724b9b2d293f55392b9f4cfa3e79d408d80/configFiles/ansibleConfigs/linuxAnsible.yml) playbook. It used a very similar process as installing the APT package. I decided to install httpd by using the ansible.builtin.yum module. This was quite simple, as I just had to specify the name of the package and the state. I set the state to present, because I wanted httpd to be installed. I then was able to run the playbook using the command `ansible-playbook linuxAnsible.yml -i inventory.txt`. The play ran successfully, and httpd was installed.
+
+**YUM Install httpd:**
+![image](https://user-images.githubusercontent.com/112715413/231569636-7a1370e3-3fa4-4fb6-8376-df5616cc9c36.png)
+
+**httpd is present:**
+![image](https://user-images.githubusercontent.com/112715413/231570284-fe2f7fd0-6fa3-40c5-a7b2-64a631e1285f.png)
 
