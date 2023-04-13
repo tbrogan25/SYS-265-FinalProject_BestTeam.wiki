@@ -20,6 +20,10 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 | [w1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/w1,-w2) | DHCP 172.16.1.100 | Windows 10 Workstation |
 | [w2](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/w1,-w2) | DHCP 172.16.1.101 | Windows 10 Workstation |
 
+## Requirements 
+
+* [[rvtm]]
+
 ## Network Diagram
 
 ### Module 1
@@ -30,8 +34,6 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 
 ![image](https://user-images.githubusercontent.com/89802481/229535962-cd39195b-f511-4aec-bd81-0562630fd35e.png)
 
-## Requirements 
 
-* [[rvtm]]
 
 
