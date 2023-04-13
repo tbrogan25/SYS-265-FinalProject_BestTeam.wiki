@@ -100,25 +100,6 @@ On DFS share:
 
 ![image](https://user-images.githubusercontent.com/89802481/231615958-0beece4d-80a9-4836-8265-9ce2ae3ed6dd.png)
 
-However, for the ``bestteam`` domain account, no profile folder was created and I received the below error. To solve this, I elevated the ``bestteam`` account to the Domain Admins group, logged in, received no error, then logged out and revoked it's position as a Domain Admin. The profile folder for ``bestteam`` appeared in the DFS share, however I could not view it from mgmt1 logged in as Domain Admin and it said I did not have read perms.
-
-## Troubleshooting
+However, for the ``bestteam`` domain account, no profile folder was created and I received the below error. To solve this, I elevated the ``bestteam`` account to the Domain Admins group, logged in, received no error, then logged out and revoked it's position as a Domain Admin. The profile folder for ``bestteam`` then successfully appeared in the DFS share.
 
 ![image](https://user-images.githubusercontent.com/89802481/231605019-80eb6052-c3de-430c-848c-0133e751846d.png)
-
-* Added RW permissions for Domain Users group to both dfs1 and dfs2 shares
-
-* Add perms to the GPO?
-------------
-bestteam-adm Account:
-- Can see into DFS bestteam-adm profile folder
-- Cannot see into DFS bessteam profile folder
-
-bestteam Account:
-- Cannot see into DFS bestteam-adm profile folder
-- Can see into DFS bessteam profile folder
-
-Essentially, each domain account can only view their respective DFS profile folders.
-
-Desired perms:
-- Domain Admin can read both folders in share
