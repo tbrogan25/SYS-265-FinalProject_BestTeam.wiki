@@ -1,5 +1,3 @@
-# Best Team's Final Project
-
 Welcome to the Best Team's SYS265 Final Project wiki!
 
 ## Final Project VMs
