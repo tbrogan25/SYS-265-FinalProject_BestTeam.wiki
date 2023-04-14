@@ -113,3 +113,5 @@ Deploying a YUM package was the second task of the [linuxAnsible.yml](https://gi
 **httpd is present:**
 ![image](https://user-images.githubusercontent.com/112715413/231570284-fe2f7fd0-6fa3-40c5-a7b2-64a631e1285f.png)
 
+## Deploying a Service on Util via Ansible
+
