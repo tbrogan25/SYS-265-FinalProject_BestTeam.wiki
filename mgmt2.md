@@ -128,6 +128,6 @@ After the playbook ran successfully, it was time to access Gitlab from W2. The f
 
 To reset the default password, I ran the command `sudo gitlab-rake "gitlab:password:reset"` on Util. I was able to set the password to a password of my choice, which I then used to log in to the Gitlab User UI. I was able to navigate throughout the UI, and it is working as intended.
 
-**A Fully Functional Gitlab**
+**A Fully Functional Gitlab:**
 ![image](https://user-images.githubusercontent.com/112715413/232095865-3b52d600-d4cb-4bb2-89ab-960e0770b845.png)
 
