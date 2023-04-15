@@ -2,7 +2,7 @@
 
 ``Set-ExecutionPolicy -ExecutionPolicy Unrestricted``
 
-With basicSetup.ps1 script, I:
+With [basicSetup.ps1](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/235c8b065debdf47a903f760337ee29f6298a1a9/windowsScripting/basicSetup.ps1) script, I configured:
 * Hostname
 * Static network config
 * Joined to domain
@@ -101,3 +101,5 @@ On DFS share:
 However, for the ``bestteam`` domain account, no profile folder was created and I received the below error. To solve this, I elevated the ``bestteam`` account to the Domain Admins group, logged in, received no error, then logged out and revoked it's position as a Domain Admin. The profile folder for ``bestteam`` then successfully appeared in the DFS share.
 
 ![image](https://user-images.githubusercontent.com/89802481/231605019-80eb6052-c3de-430c-848c-0133e751846d.png)
+
+# ADD TESTS FOR BESTTEAM ACCOUNT LIKE ABOVE
