@@ -90,16 +90,35 @@ Root path: ``\\bestteam.local\workstation-directories\%USERNAME%\Desktop``
 
 After this, the ``bestteam-adm`` domain account was logged in and a corresponding profile folder was created on the DFS, syncing all data. When I created a file on w1, it appeared on w2 as well. 
 
+## bessteam-adm Test
+
 On w1:
 
-![image](https://user-images.githubusercontent.com/89802481/231615895-6432649c-f4e8-430a-8e22-03aa72bbef34.png)
+![image](https://user-images.githubusercontent.com/89802481/232254852-cec541af-fea6-49ec-b51c-ffad37d26ae1.png)
+
+On w2:
+
+![image](https://user-images.githubusercontent.com/89802481/232254834-36c42c3a-7e72-40c8-ac33-896f150e1bcb.png)
 
 On DFS share:
 
 ![image](https://user-images.githubusercontent.com/89802481/231615958-0beece4d-80a9-4836-8265-9ce2ae3ed6dd.png)
 
+
 However, for the ``bestteam`` domain account, no profile folder was created and I received the below error. To solve this, I elevated the ``bestteam`` account to the Domain Admins group, logged in, received no error, then logged out and revoked it's position as a Domain Admin. The profile folder for ``bestteam`` then successfully appeared in the DFS share.
 
 ![image](https://user-images.githubusercontent.com/89802481/231605019-80eb6052-c3de-430c-848c-0133e751846d.png)
 
-# ADD TESTS FOR BESTTEAM ACCOUNT LIKE ABOVE
+# bestteam Test
+
+On w1:
+
+![image](https://user-images.githubusercontent.com/89802481/232254970-86a0a9d1-0ca1-49f9-9c00-bf666347eee2.png)
+
+On w2:
+
+![image](https://user-images.githubusercontent.com/89802481/232255007-e13160b9-59fb-430b-944e-e344f520d673.png)
+
+On DFS share:
+
+![image](https://user-images.githubusercontent.com/89802481/232255036-d20c7163-3733-42fe-97af-71ccaf67de92.png)
