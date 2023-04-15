@@ -34,8 +34,7 @@ Welcome to the Best Team's SYS265 Final Project wiki!
 
 ## Final Submission
 
-![image](https://user-images.githubusercontent.com/89802481/232256349-614b00a6-0887-4789-a937-cf5d996e09df.png)
-
+![image](https://user-images.githubusercontent.com/89802481/232256367-337a5d20-b789-452b-8c37-ecf1143a3cc4.png)
 
 
 
