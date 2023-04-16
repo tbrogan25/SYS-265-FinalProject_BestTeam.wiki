@@ -32,7 +32,7 @@ An official Docker NGINX image exists and can be pulled from the remote Docker H
 
 ![image](https://user-images.githubusercontent.com/89802481/230925622-8f88e01f-b49f-4534-a9e6-df7432b8cc84.png)
 
-Now the NGINX test page should appear in the browser on port 8080. 
+Now the NGINX test page should appear in the browser on port 8080. [Here](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/main/configFiles/dockerConfigs/index.html) is the linked index.html config file. 
 
 ## Adding Custom HTML to NGINX
 We will be creating a bind mount to mount a local directory containing the desired HTML files to the NGINX container. We first need to stop Docker container with:
