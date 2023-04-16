@@ -7,6 +7,7 @@ The network and other basic system configurations for CentOS 7 were done manuall
 * Creating a local admin user
 * Configuring the network adapter
 * Setting the hostname
+* Editing the [/etc/sudoers](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/blob/main/configFiles/utilConfigs/sudoers) file
 
 ### Domain Join
 
