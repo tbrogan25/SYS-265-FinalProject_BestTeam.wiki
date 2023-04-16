@@ -10,7 +10,7 @@
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another|
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1|
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share| [10](https://drive.google.com/file/d/1vN0b7Ir1VOOMZAe7zTgvXkzPDvOe4-aZ/view?usp=sharing)
-| 11 | Use Ansible to install an apt-package|
-| 12 | Use Ansible to install a yum package|
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password|
-| 14 | Use Ansible to add a new Windows domain user|
+| 11 | Use Ansible to install an [apt package](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt2#deploying-an-apt-package-with-ansible)|
+| 12 | Use Ansible to install a [yum package](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt2#deploying-a-yum-package-with-ansible)|
+| 13 | Use Ansible to add a [new Linux local user](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt2#using-ansible-to-create-linux-users) can be an SSH user or one with a password|
+| 14 | Use Ansible to add a [new Windows domain user](https://github.com/tbrogan25/SYS-265-FinalProject_BestTeam/wiki/mgmt2#using-ansible-to-create-windows-users)|
